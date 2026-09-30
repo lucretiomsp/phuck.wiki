@@ -1,3 +1,8 @@
+An embedded DSL (internal DSL) in Pharo, with a ChucK code generator as its backend.
+
+Not a transpiler. A transpiler reads source text in one language and translates it to another, any program. We never read Pharo source: arbitrary Pharo code stays Pharo. Only messages sent to Ck* objects produce ChucK.
+More than an API. An API calls into something that runs now. Here the calls build a program that runs later in another language, with its own types, time model and rules (s wait:, s random:to:). That is what makes it a language.
+Embedded because its syntax is plain Pharo (messages, blocks, cascades), so you get the browser, debugger, tests and completion for free.
 <html><head></head><body><h1>PhuckLang: first implementation design (draft, 2026-09-30)</h1>
 <p>PhuckLang builds ChucK source from Pharo objects. It is a <strong>recorder</strong>, not a transpiler: Smalltalk code runs once, at generation time, and every message sent to a <code>Ck*</code> object writes ChucK text instead of doing the work itself.</p>
 <p>Packages:</p>
