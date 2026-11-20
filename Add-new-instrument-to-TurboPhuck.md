@@ -1,5 +1,3 @@
-# Adding a synth to the TurboPhuckRig
-
 How to write a new instrument for the TurboPhuckRig: a ChucK class plus a small Pharo class, running as its own shred and played from Coypu like every other Turbo voice.
 
 The example builds **TurboSquare**, a square-wave synth with a low-pass filter. All Turbo classes live in package **PhuckFFI**, tag **TurboPhuck**. `TurboFm2Op` is the shortest real synth to copy from.
